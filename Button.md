@@ -10,11 +10,11 @@
 
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
-| `disabled`   | `boolean` |  | disable button.          |
+| `disabled`   | `String` |  | disable button.          |
 | `secondary`  | `boolean`  |      | secondary color         |
-| `hasIcon`  | `boolean`  |      | center element.         |
-| `isLoading`  | `boolean`  |      | center element.         |
-| `isWidthFull`  | `boolean`  |      | center element.         |
-| `loadingSize`  | `String`  |      | center element.         |
+| `hasIcon`  | `boolean`  |      | icon element.         |
+| `isLoading`  | `boolean`  |      | loading element.         |
+| `isWidthFull`  | `boolean`  |      | width full element.         |
+| `loadingSize`  | `String`  |      | size loader.         |
 | `type`  | `String`  |      | center element.         |
 
