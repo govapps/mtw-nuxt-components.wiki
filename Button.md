@@ -16,5 +16,5 @@
 | `isLoading`  | `boolean`  |      | loading element.         |
 | `isWidthFull`  | `boolean`  |      | width full element.         |
 | `loadingSize`  | `String`  |      | size loader.         |
-| `type`  | `String`  |      | center element.         |
+| `type`  | `String`  |      | type button.         |
 
