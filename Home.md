@@ -2,7 +2,7 @@
 
 <img src="https://github.com/govapps/mtw-nuxt-components/raw/main/assets/images/mtw-components-cover.png"/>
 
-Welcome to the Wiki Component Repository! This repository contains a collection of reusable components that can be integrated into Nuxt.js projects to accelerate development and maintain design consistency throughout the application.
+Welcome to the Components Wiki! This repository contains a collection of reusable components that can be integrated into Nuxt.js projects to accelerate development and maintain design consistency throughout the application.
 
 ## Available Components
 
