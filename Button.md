@@ -15,6 +15,6 @@
 | `hasIcon` | `boolean` | false | put the icon and text on the same line. |
 | `isLoading` | `boolean` | false | whether the button is in loading state. |
 | `isWidthFull` | `boolean` | false | sets the size to full. |
-| `loadingSize` | `"'sm'"` |      | defines the size of loader. |
-| `type`  | `String`  |      | type button.         |
+| `loadingSize` | `"sm" / "md" / "lg"` | sm | defines the size of loader. |
+| `type` | `"button" / "submit" / "reset"` | button | type button. |
 
