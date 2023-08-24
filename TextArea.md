@@ -1,9 +1,7 @@
 ## Exemple
 
 ```html
-<Textarea>
-  Hi there! 
-</textarea>
+<TextArea label="Example Comments" value="Example of filled text in TextArea." ></textArea>
 ```
 
 ## Props
