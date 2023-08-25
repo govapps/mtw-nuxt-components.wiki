@@ -16,6 +16,14 @@
 </Dialog>
 ```
 
+```typescript
+const dialog = ref(false);
+
+function closeModal() {
+  dialog.value = false;
+}
+```
+
 ## Props
 
 | Prop        | Type      | Default  | Description                              |
