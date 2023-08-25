@@ -15,8 +15,8 @@
 
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
-| `onClose` | `Function` | null |  |
-| `isOpen` | `boolean` | false | specifies whether dialog opens. |
+| `onClose` | `(Value:boolean)=>void` |  | callback to invoke when dialog is close |
+| `isOpen` | `Boolean` | false | specifies whether dialog opens. |
 | `messageAccept` | `String` | Require | confirm button text. |
 | `messageCancel` | `String` | Require | cancel button text. |
 
