@@ -2,12 +2,12 @@
 
 ```html
 <Dialog
-  @onClose="closeModal()"
-  :isOpen="true"
-  messageAccept="Yes"
-  messageCancel="No"
+  @on-close="closeModal()"
+  :is-open="true"
+  message-accept="Yes"
+  message-cancel="No"
 >
-  <Text>hi there! fasasf</Text>
+  <Text>hi there!</Text>
 </Dialog>
 ```
 
