@@ -4,42 +4,83 @@
 ##### Full Name
 ##### Use the following code to create an input for capturing the user's full name:
 ```html
-   <Input label="Full Name" id="fullName" name="fullName" type="text" placeholder="Enter your full name" value="João da Silva" />
+   <Input 
+      label="Full Name" 
+      id="fullName" 
+      name="fullName"
+      type="text"
+      placeholder="Enter your full name"
+      value="João da Silva" />
 ```
 ##### Email
 ##### Use the following code to create an input to capture the user's email:
 ```html
-   <Input label="Email" id="email" name="email" type="email" placeholder="Enter your email address" />
+   <Input 
+     label="Email" 
+     id="email" 
+     name="email"
+     type="email" 
+     placeholder="Enter your email address" />
 ```
 ##### Password
 ##### Use the following code to create an entry to capture the user's password:
 ```html
-   <Input label="Password" id="password" name="password" type="password" placeholder="Enter your password" />
+   <Input 
+     label="Password" 
+     id="password" 
+     name="password" 
+     type="password"
+     placeholder="Enter your password" />
 ```
 ##### Phone Number
 ##### Use the following code to create an entry to capture the user's phone:
 ```html
-    <Input label="Phone Number" id="phoneNumber" name="phoneNumber" type="tel" placeholder="Enter your phone number" />
+    <Input 
+       label="Phone Number" 
+       id="phoneNumber" 
+       name="phoneNumber" 
+       type="tel" 
+       placeholder="Enter your phone number" />
 ```
 ##### Age
 ##### Use the following code to create an entry to capture the user's age:
 ```html
-   <Input label="Age" id="age" name="age" type="number" placeholder="Enter your age" />
+   <Input 
+      label="Age" 
+      id="age" 
+      name="age"
+      type="number" 
+      placeholder="Enter your age" />
 ```
 ##### Search 
 ##### Use the following code to create an input to capture fetch information:
 ```html
-   <Input label="Search" id="search" name="search" type="search" placeholder="Search for something" />
+   <Input 
+     label="Search" 
+     id="search" 
+     name="search"
+     type="search" 
+     placeholder="Search for something" />
 ```
 ##### Input disabled 
 ##### Use the following code to disable an entry:
 ```html
-   <Input label="Disabled Input" name="disabledInput" type="text" placeholder="This input is disabled" disabled />
+   <Input 
+      label="Disabled 
+      Input" name="disabledInput" 
+      type="text" 
+      placeholder="This input is disabled"
+      disabled />
 ```
 ##### Input Error 
 ##### Use the following code to report an error on input:
 ```html
-   <Input label="Username" name="username" type="text" placeholder="Enter your username" isError />
+   <Input 
+     label="Username" 
+     name="username" 
+     type="text" 
+     placeholder="Enter your username" 
+     isError />
 ```
 ##### TextArea
 ##### Use the following code to transform an input into a textarea:
@@ -58,11 +99,23 @@
 ##### Use the following code to create and display help text in the input:
 ###### displaying a helper text.
 ```html
-   <Input label="Username" name="username" type="text" placeholder="Enter your username" showHelperText helperText="Choose a unique username that you'll use to log in." />
+   <Input 
+      label="Username"
+      name="username" 
+      type="text" 
+      placeholder="Enter your username" 
+      showHelperText 
+      helperText="Choose a unique username that you'll use to log in." />
 ```
 ###### not displaying a helper text.
 ```html
-   <Input label="Username" name="username" type="text" placeholder="Enter your username" !showHelperText helperText="Choose a unique username that you'll use to log in." />
+   <Input 
+     label="Username" 
+     name="username" 
+     type="text" 
+     placeholder="Enter your username" 
+     !showHelperText 
+     helperText="Choose a unique username that you'll use to log in." />
 ```
 
 ### Functions
