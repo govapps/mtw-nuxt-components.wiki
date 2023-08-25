@@ -2,13 +2,18 @@
 
 ```html
 <Dialog
-  :on-close="closeModal"
-  :is-open="true"
-  message-accept="Yes"
-  message-cancel="No"
->
-  <Text>hi there!</Text>
-</Dialog>
+    :is-open="dialog"
+    message-accept="Yes"
+    message-cancel="No"
+    :on-close="closeModal"
+  >
+    <template #title>
+      hello world
+    </template>
+    <template #body>
+      hi there, do you confirm this?
+    </template>
+  </Dialog>
 ```
 
 ## Props
