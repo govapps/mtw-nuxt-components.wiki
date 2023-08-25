@@ -44,7 +44,14 @@
 ##### TextArea
 ##### Use the following code to transform an input into a textarea:
 ```html
-   <Input label="Comments" id="comments" name="comments" type="text" placeholder="Enter your comments" value="my comments" variant="textarea" />
+   <Input 
+       label="Comments" 
+       id="comments" 
+       name="comments" 
+       type="text" 
+       placeholder="Enter your comments" 
+       value="my comments" 
+       variant="textarea" />
 ```
 
 ##### Input helper text
