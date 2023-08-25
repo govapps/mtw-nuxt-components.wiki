@@ -19,7 +19,7 @@
 ##### Phone Number
 ##### Use the following code to create an entry to capture the user's phone:
 ```html
-   <Input label="Password" id="password" name="password" type="password" placeholder="Enter your password" />
+    <Input label="Phone Number" id="phoneNumber" name="phoneNumber" type="tel" placeholder="Enter your phone number" />
 ```
 ##### Age
 ##### Use the following code to create an entry to capture the user's age:
