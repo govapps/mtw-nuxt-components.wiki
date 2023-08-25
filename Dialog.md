@@ -2,7 +2,7 @@
 
 ```html
 <Dialog
-  @on-close="closeModal()"
+  :on-close="closeModal"
   :is-open="true"
   message-accept="Yes"
   message-cancel="No"
