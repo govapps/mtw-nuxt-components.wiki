@@ -1,8 +1,7 @@
 ## Exemples
 ### Basic Usage
 
-##### Full Name
-##### Use the following code to create an input for capturing the user's full name:
+##### Full Name - Use the following code to create an input for capturing the user's full name:
 ```html
    <Input 
       label="Full Name" 
@@ -12,8 +11,7 @@
       placeholder="Enter your full name"
       value="João da Silva" />
 ```
-##### Email
-##### Use the following code to create an input to capture the user's email:
+##### Email - Use the following code to create an input to capture the user's email:
 ```html
    <Input 
      label="Email" 
@@ -22,8 +20,7 @@
      type="email" 
      placeholder="Enter your email address" />
 ```
-##### Password
-##### Use the following code to create an entry to capture the user's password:
+##### Password - Use the following code to create an entry to capture the user's password:
 ```html
    <Input 
      label="Password" 
@@ -32,8 +29,7 @@
      type="password"
      placeholder="Enter your password" />
 ```
-##### Phone Number
-##### Use the following code to create an entry to capture the user's phone:
+##### Phone Number - Use the following code to create an entry to capture the user's phone:
 ```html
     <Input 
        label="Phone Number" 
@@ -42,8 +38,7 @@
        type="tel" 
        placeholder="Enter your phone number" />
 ```
-##### Age
-##### Use the following code to create an entry to capture the user's age:
+##### Age - Use the following code to create an entry to capture the user's age:
 ```html
    <Input 
       label="Age" 
@@ -52,8 +47,7 @@
       type="number" 
       placeholder="Enter your age" />
 ```
-##### Search 
-##### Use the following code to create an input to capture fetch information:
+##### Search - Use the following code to create an input to capture fetch information:
 ```html
    <Input 
      label="Search" 
@@ -62,8 +56,7 @@
      type="search" 
      placeholder="Search for something" />
 ```
-##### Input disabled 
-##### Use the following code to disable an entry:
+##### Input disabled - Use the following code to disable an entry:
 ```html
    <Input 
       label="Disabled 
@@ -72,8 +65,7 @@
       placeholder="This input is disabled"
       disabled />
 ```
-##### Input Error 
-##### Use the following code to report an error on input:
+##### Input Error - Use the following code to report an error on input:
 ```html
    <Input 
      label="Username" 
@@ -82,8 +74,7 @@
      placeholder="Enter your username" 
      isError />
 ```
-##### TextArea
-##### Use the following code to transform an input into a textarea:
+##### TextArea - Use the following code to transform an input into a textarea:
 ```html
    <Input 
        label="Comments" 
@@ -95,8 +86,7 @@
        variant="textarea" />
 ```
 
-##### Input helper text
-##### Use the following code to create and display help text in the input:
+##### Input helper text - Use the following code to create and display help text in the input:
 ###### displaying a helper text.
 ```html
    <Input 
