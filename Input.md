@@ -1,52 +1,54 @@
 ## Exemples
-### Input Standard 
+### Basic Usage
 
 ##### Full Name
+##### Use the following code to create an input for capturing the user's full name:
 ```html
    <Input label="Full Name" id="fullName" name="fullName" type="text" placeholder="Enter your full name" value="João da Silva" />
 ```
 ##### Email
+##### Use the following code to create an input to capture the user's email:
 ```html
    <Input label="Email" id="email" name="email" type="email" placeholder="Enter your email address" />
 ```
 ##### Password
+##### Use the following code to create an entry to capture the user's password:
 ```html
    <Input label="Password" id="password" name="password" type="password" placeholder="Enter your password" />
 ```
 ##### Phone Number
+##### Use the following code to create an entry to capture the user's phone:
 ```html
    <Input label="Password" id="password" name="password" type="password" placeholder="Enter your password" />
 ```
 ##### Age
+##### Use the following code to create an entry to capture the user's age:
 ```html
    <Input label="Age" id="age" name="age" type="number" placeholder="Enter your age" />
 ```
 ##### Search 
-```html
-   <Input label="Search" id="search" name="search" type="search" placeholder="Search for something" />
-```
-##### Search 
+##### Use the following code to create an input to capture fetch information:
 ```html
    <Input label="Search" id="search" name="search" type="search" placeholder="Search for something" />
 ```
 ##### Input disabled 
-```html
-   <Input label="Disabled Input" name="disabledInput" type="text" placeholder="This input is disabled" disabled />
-```
-##### Input disabled 
+##### Use the following code to disable an entry:
 ```html
    <Input label="Disabled Input" name="disabledInput" type="text" placeholder="This input is disabled" disabled />
 ```
 ##### Input Error 
+##### Use the following code to report an error on input:
 ```html
    <Input label="Username" name="username" type="text" placeholder="Enter your username" isError />
 ```
 ##### TextArea
+##### Use the following code to transform an input into a textarea:
 ```html
    <Input label="Comments" id="comments" name="comments" type="text" placeholder="Enter your comments" value="my comments" variant="textarea" />
 ```
 
 ##### Input helper text
+##### Use the following code to create and display help text in the input:
 ###### displaying a helper text.
 ```html
    <Input label="Username" name="username" type="text" placeholder="Enter your username" showHelperText helperText="Choose a unique username that you'll use to log in." />
@@ -56,6 +58,7 @@
    <Input label="Username" name="username" type="text" placeholder="Enter your username" !showHelperText helperText="Choose a unique username that you'll use to log in." />
 ```
 
+### Functions
 
 ## Props
 
