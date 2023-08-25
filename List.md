@@ -8,7 +8,7 @@
 
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
-| `title` | `String` |  | callback to invoke when dialog is close |
-| `subtitle` | `String` |  | specifies whether dialog opens. |
-| `items` | `ItemList` | Require | confirm button text. |
+| `title` | `String` |  | sets header's list |
+| `subtitle` | `String` |  | sets subtitle's list |
+| `items` | `ItemList[]` | require | values of the component |
 
