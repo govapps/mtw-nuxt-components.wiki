@@ -1,5 +1,5 @@
 ## Exemple
-
+### Basic Usage
 ```html
 <Dialog
   :is-open="dialog"
@@ -14,14 +14,16 @@
     hi there, do you confirm this?
   </template>
 </Dialog>
-```
 
-```typescript
+<script lang="ts" setup>
+import { ref, } from "vue";
+
 const dialog = ref(false);
 
-function closeModal() {
+function closeModal () {
   dialog.value = false;
 }
+</script>
 ```
 
 ## Props
