@@ -1,6 +1,9 @@
 ## Exemple
 ### Basic Usage
 ```html
+<Button @click="openModal">
+  Click-me
+</Button>
 <Dialog
   :is-open="dialog"
   message-accept="Yes"
@@ -19,6 +22,10 @@
 import { ref, } from "vue";
 
 const dialog = ref(false);
+
+function openModal () {
+  dialog.value = true;
+}
 
 function closeModal () {
   dialog.value = false;
