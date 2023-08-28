@@ -1,4 +1,4 @@
-## Exemple
+## Exemple 
 
 ```html
 <FlyoutMenu />
@@ -8,6 +8,6 @@
 
 | Description                              |
 |------------------------------------------|
-| a menu with sections for redirects |
+| a menu with sections for redirects       |
 
 
