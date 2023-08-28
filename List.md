@@ -1,7 +1,119 @@
 ## Exemple
-
+### Basic Usage
 ```html
-<List title="hello world" subtitle="test" :items="items" />
+<List :items="items" />
+
+<script lang="ts" setup>
+import { ref, } from "vue";
+
+const items = ref([
+  {
+    title: "item-1",
+    desc: "description-1",
+    obj: "",
+    isUrl: false,
+    button: {
+      label: "Click-me",
+      class: "",
+      click: () => {
+        alert("#1 Hi there!");
+      }
+    }
+  },
+  {
+    title: "item-2",
+    desc: "description-2",
+    obj: "",
+    isUrl: false,
+    button: {
+      label: "Click-me",
+      class: "",
+      click: () => {
+        alert("#2 Hi there!");
+      }
+    }
+  }
+]);
+
+</script>
+```
+
+### Title
+```html
+<List :title="'Title'" :items="items" />
+
+<script lang="ts" setup>
+import { ref, } from "vue";
+
+const items = ref([
+  {
+    title: "item-1",
+    desc: "description-1",
+    obj: "",
+    isUrl: false,
+    button: {
+      label: "Click-me",
+      class: "",
+      click: () => {
+        alert("#1 Hi there!");
+      }
+    }
+  },
+  {
+    title: "item-2",
+    desc: "description-2",
+    obj: "",
+    isUrl: false,
+    button: {
+      label: "Click-me",
+      class: "",
+      click: () => {
+        alert("#2 Hi there!");
+      }
+    }
+  }
+]);
+
+</script>
+```
+
+### Subtitle
+```html
+<List :title="'Title'" :subtitle="'Subtitle'" :items="items" />
+
+<script lang="ts" setup>
+import { ref, } from "vue";
+
+const items = ref([
+  {
+    title: "item-1",
+    desc: "description-1",
+    obj: "",
+    isUrl: false,
+    button: {
+      label: "Click-me",
+      class: "",
+      click: () => {
+        alert("#1 Hi there!");
+      }
+    }
+  },
+  {
+    title: "item-2",
+    desc: "description-2",
+    obj: "",
+    isUrl: false,
+    button: {
+      label: "Click-me",
+      class: "",
+      click: () => {
+        alert("#2 Hi there!");
+      }
+    }
+  }
+]);
+
+</script>
 ```
 
 ## Props
