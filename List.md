@@ -10,7 +10,7 @@ const items = ref([
   {
     title: "item-1",
     desc: "description-1",
-    obj: "",
+    obj: "text-amber-600",
     isUrl: false,
     button: {
       label: "Click-me",
@@ -27,7 +27,7 @@ const items = ref([
     isUrl: false,
     button: {
       label: "Click-me",
-      class: "",
+      class: "text-green-600",
       click: () => {
         alert("#2 Hi there!");
       }
@@ -46,14 +46,14 @@ const items = ref([
 import { ref, } from "vue";
 
 const items = ref([
-  {
+ {
     title: "item-1",
     desc: "description-1",
     obj: "",
     isUrl: false,
     button: {
       label: "Click-me",
-      class: "",
+      class: "text-amber-600",
       click: () => {
         alert("#1 Hi there!");
       }
@@ -66,7 +66,7 @@ const items = ref([
     isUrl: false,
     button: {
       label: "Click-me",
-      class: "",
+      class: "text-green-600",
       click: () => {
         alert("#2 Hi there!");
       }
