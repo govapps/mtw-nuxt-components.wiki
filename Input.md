@@ -80,7 +80,7 @@
        label="Comments" 
        id="comments" 
        name="comments" 
-       type="text" 
+       type="textarea" 
        placeholder="Enter your comments" 
        value="my comments" 
        variant="textarea" />
@@ -110,6 +110,32 @@
 
 ### Functions
 
+##### Input Onchange:
+
+```html
+<Input
+  id="name"
+  label="Name"
+  name="name"
+  type="text"
+  placeholder="Enter your name"
+  :on-change="onChange"
+/>
+
+<script lang="ts" setup>
+ import { ref, } from "vue";
+
+ const name = ref("");
+
+ function onChange (value: string) {
+   name.value = value;
+ }
+</script>
+  
+```
+
+
+
 ## Props
 
 | Prop        | Type      | Default  | Description                              |
@@ -119,7 +145,7 @@
 | `name` | `String`  |    |   The name of the input element.      |
 | `value` | `String`  |     | The text value of the input.        |
 | `label` | `String`  |     | The text label for the input.        |
-| `type` | `String`  | "text"    | The type of input ("text", "password").        |
+| `type` | `String`  | "text","textarea","email","password","tel","number","search"  | The type of input ("text", "password").        |
 | `placeholder` | `String`  |     | The placeholder text for the input.        |
 | `isError` | `String`  | false    |  Indicates whether an error is present.       |
 | `disabled` | `String`  | false    | Disables the input element.        |
@@ -128,10 +154,11 @@
 | `validateOnUpdate` | `Boolean`  | false    |    Validates on input update.     |
 | `blockPaste` | `Boolean`  | false    |   Blocks paste events.      |
 | `blockCopy` | `Boolean`  | false    |    Blocks copy events.     |
-| `onChange`   | `Function` |  | Callback function on input change.          |
-| `validateWhen`   | `Function` |  | Function to determine when to validate.          |
-| `validate`   | `Function` |  | Function to perform validation.          |
-| `onValidate`   | `Function` |  | Callback function after validation.          |
+| `onChange`   | (value: string, event: any) => void |  | Callback function on input change.          |
+| `onBlur`   | (value: string, event: any) => void |  | Callback function triggered when the input loses focus.         |
+| `validateWhen`   | (value: string) => boolean |  | Function to determine when to validate.          |
+| `validate`   | (value: string) => boolean |  | Function to perform validation.          |
+| `onValidate`   | (isError: boolean)=> void |  | Callback function after validation.          |
 
 
 
