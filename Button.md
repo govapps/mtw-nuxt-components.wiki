@@ -1,9 +1,24 @@
 ## Exemple
 
 ```html
-<Button>
-  Click me!
-</Button>
+<template>
+  <div class="text-center">
+    <p>{{ example }}</p>
+    <Button @click="onChange">
+      button
+    </Button>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { ref, } from "vue";
+
+const example = ref("value");
+
+function onChange () {
+  example.value = "changed value";
+}
+</script>
 ```
 
 ## Props
