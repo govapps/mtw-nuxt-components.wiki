@@ -1,14 +1,10 @@
 ## Exemple
 
 ```html
-<template>
-  <div class="text-center">
-    <p>{{ example }}</p>
-    <Button @click="onChange">
-      button
-    </Button>
-  </div>
-</template>
+<p>{{ example }}</p>
+<Button @click="onChange">
+  Click-me
+</Button>
 
 <script lang="ts" setup>
 import { ref, } from "vue";
