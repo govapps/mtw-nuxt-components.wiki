@@ -134,6 +134,31 @@
   
 ```
 
+##### Input OnBlur:
+
+```html
+<Input
+  id="name"
+  label="Name"
+  name="name"
+  type="text"
+  placeholder="Enter your name"
+  :on-blur="onBlur"
+/>
+
+<script lang="ts" setup>
+ import { ref, } from "vue";
+
+ const name = ref("");
+
+ function onBlur (value: string) {
+   name.value = value;
+ }
+</script>
+  
+```
+
+
 
 
 ## Props
@@ -145,7 +170,7 @@
 | `name` | `String`  |    |   The name of the input element.      |
 | `value` | `String`  |     | The text value of the input.        |
 | `label` | `String`  |     | The text label for the input.        |
-| `type` | `String`  | "text","textarea","email","password","tel","number","search"  | The type of input ("text", "password").        |
+| `type` | `String`  | {"text","textarea","email","password","tel","number","search"}  | The type of input ("text", "password").        |
 | `placeholder` | `String`  |     | The placeholder text for the input.        |
 | `isError` | `String`  | false    |  Indicates whether an error is present.       |
 | `disabled` | `String`  | false    | Disables the input element.        |
