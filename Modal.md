@@ -30,6 +30,7 @@ function closeModal () {
 ## Props
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
-| `onClose` | `"sm" / "md" / "lg"` | "sm" | width of the circle |
+| `onClose` | `() => void` | require | width of the circle |
+| `isOpen` | `Boolean` | require | width of the circle |
 
 
