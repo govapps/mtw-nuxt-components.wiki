@@ -10,11 +10,11 @@ const items = ref([
   {
     title: "item-1",
     desc: "description-1",
-    obj: "text-amber-600",
+    obj: "",
     isUrl: false,
     button: {
       label: "Click-me",
-      class: "",
+      class: "text-amber-600",
       click: () => {
         alert("#1 Hi there!");
       }
