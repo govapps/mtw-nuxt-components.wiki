@@ -30,7 +30,7 @@ function closeModal () {
 ## Props
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
-| `onClose` | `() => void` | require | width of the circle |
-| `isOpen` | `Boolean` | require | width of the circle |
+| `onClose` | `() => void` | require | callback to invoke when modal is close |
+| `isOpen` | `Boolean` | require | specifies whether modal opens. |
 
 
