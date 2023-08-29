@@ -163,33 +163,41 @@
 ```html
 <template>
   <div>
-    <form @submit.prevent="onSend">
-      <Input
-        label="Password"
-        name="password"
-        type="password"
-        placeholder="Enter your Password"
-        :value="formData.passwd"
-        validate-with-on-blur
-        :on-change="onChange"
-        :on-validate="onValidate"
-        :validate="validateS"
-        :is-error="isValideAll ?? false"
-        :helper-text="'senha deve ser maior que 4 caracteres'"
-        :validate-on-update="isValideAll"
-      />
+    <Container>
+      <form @submit.prevent="onSend">
+        <Input
+          label="Login"
+          name="login"
+          type="text"
+          placeholder="Entre com o login"
+          :value="formData.login"
+        />
 
-      <div>
-        <Button
-          :is-loading="isLoading"
-          loading-size="md"
-          is-width-full
-          type="submit"
-        >
-          {{ "Login" }}
-        </Button>
-      </div>
-    </form>
+        <Input
+          label="Senha"
+          name="password"
+          type="password"
+          placeholder="entre com a senha"
+          :value="formData.passwd"
+          validate-with-on-blur
+          :on-change="onChange"
+          :on-validate="onValidate"
+          :validate="validateS"
+          :helper-text="helperText"
+          :validate-on-update="isValideAll"
+        />
+
+        <div>
+          <Button
+            loading-size="md"
+            is-width-full
+            type="submit"
+          >
+            {{ "Login" }}
+          </Button>
+        </div>
+      </form>
+    </Container>
   </div>
 </template>
 
