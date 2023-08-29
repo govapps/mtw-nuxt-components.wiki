@@ -158,6 +158,83 @@
   
 ```
 
+##### Input Validate:
+
+```html
+<template>
+  <div>
+    <form @submit.prevent="onSend">
+      <Input
+        label="Password"
+        name="password"
+        type="password"
+        placeholder="Enter your Password"
+        :value="formData.passwd"
+        validate-with-on-blur
+        :on-change="onChange"
+        :on-validate="onValidate"
+        :validate="validateS"
+        :is-error="isValideAll ?? false"
+        :helper-text="'senha deve ser maior que 4 caracteres'"
+        :validate-on-update="isValideAll"
+      />
+
+      <div>
+        <Button
+          :is-loading="isLoading"
+          loading-size="md"
+          is-width-full
+          type="submit"
+        >
+          {{ "Login" }}
+        </Button>
+      </div>
+    </form>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { ref, reactive, } from "vue";
+
+const formData = reactive({ passwd: "" });
+
+const formDataValidate = reactive({ passwd: false });
+
+const isValideAll = ref(false);
+const isLoading = ref(false);
+
+function onChange (value: string) {
+  formData.passwd = value;
+}
+
+function onValidate (erro: boolean) {
+  formDataValidate.passwd = erro;
+}
+
+function validateS (value: string) {
+  if (value.length >= 4) {
+    isValideAll.value = false;
+
+    return true;
+  } else {
+    isValideAll.value = true;
+
+    return false;
+  }
+}
+
+function onSend (e: Event) {
+  e.preventDefault();
+
+  isValideAll.value = true;
+  // isLoading.value = true;
+}
+
+</script>
+  
+```
+
+
 
 
 
