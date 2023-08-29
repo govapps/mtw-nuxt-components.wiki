@@ -196,38 +196,46 @@
 <script lang="ts" setup>
 import { ref, reactive, } from "vue";
 
-const formData = reactive({ passwd: "" });
+// 'formData' armazena os dados de formulário
+const formData = reactive({ login: "", passwd: "" });
 
+// 'formDataValidate' armazena as validações do formulário
 const formDataValidate = reactive({ passwd: false });
 
+// validador dos campos
 const isValideAll = ref(false);
-const isLoading = ref(false);
 
+// texto que aparece abaixo input, informando um erro nele
+const helperText = ref("");
+
+// Função para atualizar o valor da senha
 function onChange (value: string) {
   formData.passwd = value;
 }
 
+// Função para validar a senha baseado no erro
 function onValidate (erro: boolean) {
   formDataValidate.passwd = erro;
 }
 
+// Função para validar a senha exibindo o HelperText e deixando a borda vermelha e atualizando de tiver tudo certo a validação geral
 function validateS (value: string) {
   if (value.length >= 4) {
     isValideAll.value = false;
 
     return true;
   } else {
+    helperText.value = "senha deve ser maior que 4 caracteres";
     isValideAll.value = true;
 
     return false;
   }
 }
 
+// Função para enviar o Formulario
 function onSend (e: Event) {
   e.preventDefault();
-
   isValideAll.value = true;
-  // isLoading.value = true;
 }
 
 </script>
