@@ -10,7 +10,10 @@ const items = ref([
   {
     title: "item-1",
     desc: "description-1",
-    obj: "",
+    obj: {
+      name: "item1",
+      description: "description1",
+    },
     isUrl: false,
     button: {
       label: "Click-me",
@@ -23,7 +26,10 @@ const items = ref([
   {
     title: "item-2",
     desc: "description-2",
-    obj: "",
+    obj: {
+      name: "item2",
+      description: "description2",
+    },
     isUrl: false,
     button: {
       label: "Click-me",
@@ -49,7 +55,10 @@ const items = ref([
  {
     title: "item-1",
     desc: "description-1",
-    obj: "",
+    obj: {
+      name: "item1",
+      description: "description1",
+    },
     isUrl: false,
     button: {
       label: "Click-me",
@@ -62,7 +71,10 @@ const items = ref([
   {
     title: "item-2",
     desc: "description-2",
-    obj: "",
+    obj: {
+      name: "item2",
+      description: "description2",
+    },
     isUrl: false,
     button: {
       label: "Click-me",
@@ -88,7 +100,10 @@ const items = ref([
   {
     title: "item-1",
     desc: "description-1",
-    obj: "",
+    obj: {
+      name: "item1",
+      description: "description1",
+    },
     isUrl: false,
     button: {
       label: "Click-me",
@@ -101,7 +116,10 @@ const items = ref([
   {
     title: "item-2",
     desc: "description-2",
-    obj: "",
+    obj: {
+      name: "item2",
+      description: "description2",
+    },
     isUrl: false,
     button: {
       label: "Click-me",
