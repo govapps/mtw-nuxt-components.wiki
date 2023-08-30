@@ -204,6 +204,7 @@
           validate-with-on-blur
           :on-change="onChange"
           :on-validate="onValidate"
+          :validate-when="validateWhen"
           :validate="validatePass"
           :helper-text="helperText"
           :validate-on-update="isValideAll"
@@ -249,6 +250,14 @@ function onValidate (erro: boolean) {
   formDataValidate.passwd = erro;
 }
 
+function validateWhen (value: string) {
+  if (value.length > 2) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
 // Função para validar a senha exibindo o HelperText e deixando a borda vermelha e atualizando de tiver tudo certo a validação geral
 function validatePass (value: string) {
   if (value.length >= 4) {
@@ -270,6 +279,7 @@ function onSend (e: Event) {
 }
 
 </script>
+
 
 
 
