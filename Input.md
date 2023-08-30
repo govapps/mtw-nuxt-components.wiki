@@ -167,8 +167,10 @@
       <form @submit.prevent="onSend">
         <!--
           Campo de entrada para o login do usuario:
-          - O rótulo "Login" é exibido ao lado do campo.
+          - O rótulo "Login" é exibido no canto superior a esquerda.
           - "type" está definido como "text" para aceitar tipo de entrada texto.
+          - O espaço reservado ("placeholder") instrui o usuário a inserir o login do usuario.
+          - ":value" atribui o valor do login ao reactive data "formData.login".
          -->
 
         <Input
@@ -180,7 +182,7 @@
 
         <!--
           Campo de entrada para a senha:
-          - O rótulo "Senha" é exibido ao lado do campo.
+          - O rótulo "Senha" é exibido canto superior a esquerda.
           - "name" é o nome do campo no formulário.
           - "type" está definido como "password" para ocultar a entrada do texto.
           - O espaço reservado ("placeholder") instrui o usuário a inserir a senha.
@@ -268,6 +270,7 @@ function onSend (e: Event) {
 }
 
 </script>
+
 
 
   
