@@ -266,7 +266,80 @@ function onSend (e: Event) {
  
 ```
 
+##### Input use validateWhen:
 
+```html
+<template>
+  <div>
+    <Container>
+      <!--
+        Campo de entrada para o cpf:
+        - O rótulo "CPF" é exibido canto superior a esquerda.
+        - "name" é o nome do campo.
+        - "type" está definido como "text" para a entrada de texto.
+        - O espaço reservado ("placeholder") instrui o usuário a inserir o cpf.
+        - ":value" atribui o valor do cpf ao reactive data "formData.cpf".
+        - ":validate-when" chama a função "validateWhen" para realizar Resquest.
+        - ":on-change" chama a função "onChange" ao alterar o valor da senha.
+        - ":on-validate" chama a função "onValidate" para tratar a validação.
+        - ":validate" usa a função "validateCPF" para verificar os caracteres do cpf.
+        - ":helper-text" exibe um texto de ajuda, possivelmente um erro de validação.
+      -->
+      <Input
+        label="CPF"
+        name="cpf"
+        type="text"
+        placeholder="entre com o CPF"
+        :value="formData.cpf"
+        :validate-when="validateWhen"
+        :on-change="onChange"
+        :on-validate="onValidate"
+        :validate="validateCpf"
+        :helper-text="'(CPF) deve conter 11 caracteres'"
+      />
+    </Container>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { reactive, } from "vue";
+
+// 'formData' armazena os dados
+const formData = reactive({ cpf: "" });
+
+// 'formDataValidate' armazena as validações
+const formDataValidate = reactive({ cpf: false });
+
+// Função para atualizar o valor do cpf
+function onChange (value: string) {
+  formData.cpf = value;
+}
+
+// Função para validar o cpf baseado no erro
+function onValidate (erro: boolean) {
+  formDataValidate.cpf = erro;
+}
+
+function validateWhen (value: string) {
+  if (value.length > 10) {
+    // validate your request here
+    return true;
+  } else {
+    return false;
+  }
+}
+
+// Função para validar a quantidade de caracteres do cpf
+function validateCpf (value: string) {
+  if (value.length > 10 && value.length < 12) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+</script>
+```
 
 ## Props
 
@@ -291,7 +364,4 @@ function onSend (e: Event) {
 | `validateWhen`   | (value: string) => boolean |  | Function to determine when to validate.          |
 | `validate`   | (value: string) => boolean |  | Function to perform validation.          |
 | `onValidate`   | (isError: boolean)=> void |  | Callback function after validation.          |
-
-
-
 
