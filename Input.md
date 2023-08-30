@@ -161,6 +161,7 @@
 ##### Input Validate:
 
 ```html
+
 <template>
   <div>
     <Container>
@@ -206,7 +207,7 @@
           :on-validate="onValidate"
           :validate-when="validateWhen"
           :validate="validatePass"
-          :helper-text="helperText"
+          :helper-text="'senha deve ser maior que 4 caracteres'"
           :validate-on-update="isValideAll"
         />
 
@@ -237,9 +238,6 @@ const formDataValidate = reactive({ passwd: false });
 // validador dos campos
 const isValideAll = ref(false);
 
-// texto que aparece abaixo input, informando um erro nele
-const helperText = ref("");
-
 // Função para atualizar o valor da senha
 function onChange (value: string) {
   formData.passwd = value;
@@ -261,13 +259,8 @@ function validateWhen (value: string) {
 // Função para validar a senha exibindo o HelperText e deixando a borda vermelha e atualizando de tiver tudo certo a validação geral
 function validatePass (value: string) {
   if (value.length >= 4) {
-    isValideAll.value = false;
-
     return true;
   } else {
-    helperText.value = "senha deve ser maior que 4 caracteres";
-    isValideAll.value = true;
-
     return false;
   }
 }
@@ -279,8 +272,6 @@ function onSend (e: Event) {
 }
 
 </script>
-
-
 
 
   
