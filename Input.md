@@ -165,13 +165,33 @@
   <div>
     <Container>
       <form @submit.prevent="onSend">
+        <!--
+          Campo de entrada para o login do usuario:
+          - O rótulo "Login" é exibido ao lado do campo.
+          - "type" está definido como "text" para aceitar tipo de entrada texto.
+         -->
+
         <Input
           label="Login"
-          name="login"
           type="text"
           placeholder="Entre com o login"
           :value="formData.login"
         />
+
+        <!--
+          Campo de entrada para a senha:
+          - O rótulo "Senha" é exibido ao lado do campo.
+          - "name" é o nome do campo no formulário.
+          - "type" está definido como "password" para ocultar a entrada do texto.
+          - O espaço reservado ("placeholder") instrui o usuário a inserir a senha.
+          - ":value" atribui o valor da senha ao reactive data "formData.passwd".
+          - "validate-with-on-blur" valida a senha ao perder o foco.
+          - ":on-change" chama a função "onChange" ao alterar o valor da senha.
+          - ":on-validate" chama a função "onValidate" para tratar a validação.
+          - ":validate" usa a função "validatePass" para verificar a senha.
+          - ":helper-text" exibe um texto de ajuda, possivelmente um erro de validação.
+          - ":validate-on-update" controla a validação no momento da atualização.
+        -->
 
         <Input
           label="Senha"
@@ -182,12 +202,13 @@
           validate-with-on-blur
           :on-change="onChange"
           :on-validate="onValidate"
-          :validate="validateS"
+          :validate="validatePass"
           :helper-text="helperText"
           :validate-on-update="isValideAll"
         />
 
         <div>
+          <!-- Um botão que, ao ser clicado, dispara um evento para enviar as informações do formulário. -->
           <Button
             loading-size="md"
             is-width-full
@@ -227,7 +248,7 @@ function onValidate (erro: boolean) {
 }
 
 // Função para validar a senha exibindo o HelperText e deixando a borda vermelha e atualizando de tiver tudo certo a validação geral
-function validateS (value: string) {
+function validatePass (value: string) {
   if (value.length >= 4) {
     isValideAll.value = false;
 
@@ -247,6 +268,8 @@ function onSend (e: Event) {
 }
 
 </script>
+
+
   
 ```
 
