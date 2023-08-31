@@ -7,6 +7,31 @@
   Hi there! 
 </text>
 
+<!-- h2 -->
+<Text variant="h2">
+  Hi there! 
+</text>
+
+<!-- h3 -->
+<Text variant="h3">
+  Hi there! 
+</text>
+
+<!-- h4 -->
+<Text variant="h4">
+  Hi there! 
+</text>
+
+<!-- h5 -->
+<Text variant="h5">
+  Hi there! 
+</text>
+
+<!-- h6 -->
+<Text variant="h6">
+  Hi there! 
+</text>
+
 <!-- P -->
 <Text variant="p">
   Hi there! 
