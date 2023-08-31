@@ -2,17 +2,12 @@
 
 ### Basic Usage
 ```html
-<Loader />
-```
-
-### Size
-```html
-<Loader :size="'lg'" />
+<LoaderText :text="'loading'" />
 ```
 
 ## Props
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
-| `size` | `"sm" / "md" / "lg"` | "sm" | width of the circle |
+| `text` | `String` | "carregando dados ..." | content that appears along with loading |
 
 
