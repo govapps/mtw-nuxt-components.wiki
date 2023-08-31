@@ -2,7 +2,7 @@
 
 ### Variant - Tags
 ```html
-<!-- H1 -->
+<!-- h1 -->
 <Text variant="h1">
   Hi there! 
 </text>
