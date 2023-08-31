@@ -49,7 +49,7 @@ function alertItem (item: any) {
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
 | `title` | `String` | require | sets title of item |
-| `subtitle` | `String` | require | sets subtitle of item |
-| `complement` | `String` | require | sets complement of item |
-| `description` | `String` | require | sets description of item |
+| `subtitle` | `String` |  | sets subtitle of item |
+| `complement` | `String` |  | sets complement of item |
+| `description` | `String` |  | sets description of item |
 
