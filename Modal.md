@@ -126,6 +126,32 @@ function closeModal () {
 </script>
 ```
 
+### Size
+```html
+<Button @click="openModal">
+  click
+</Button>
+<Modal :is-open="open" :on-close="closeModal" size="w-full">
+  <template #body>
+    Body content
+  </template>
+</Modal>
+
+<script lang="ts" setup>
+import { ref, } from "vue";
+
+const open = ref(false);
+
+function openModal () {
+  open.value = true;
+}
+function closeModal () {
+  open.value = false;
+}
+
+</script>
+```
+
 ## Props
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
