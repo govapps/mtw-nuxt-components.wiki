@@ -111,6 +111,13 @@ function onChange () {
 </Button>
 ```
 
+### styleButton
+```html
+<Button style-button="roundedFull" @click="onChange" >
+  click-me
+</Button>
+```
+
 ## Props
 | Prop        | Type      | Default  | Description                              |
 |-------------|-----------|----------|------------------------------------------|
@@ -121,4 +128,5 @@ function onChange () {
 | `isWidthFull` | `Boolean` | false | sets the size to full. |
 | `loadingSize` | `"sm" / "md" / "lg"` | sm | defines the size of loader. |
 | `type` | `"button" / "submit" / "reset"` | button | type button. |
+| `styleButton` | `"rounded" / "roundedFull" / "outlineRounded"` | rounded | button shape. |
 
