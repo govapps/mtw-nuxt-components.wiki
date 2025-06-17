@@ -356,6 +356,7 @@ function validateCpf (value: string) {
 | `disabled` | `String`  | false    | Disables the input element.        |
 | `showHelperText` | `Boolean`  | false    |   Indicates whether to show helper text.     |
 | `helperText` | `String`  |     |  The helper text to display.      |
+| `validateWithOnBlur` | `Boolean` | false |  |
 | `validateOnUpdate` | `Boolean`  | false    |    Validates on input update.     |
 | `blockPaste` | `Boolean`  | false    |   Blocks paste events.      |
 | `blockCopy` | `Boolean`  | false    |    Blocks copy events.     |
