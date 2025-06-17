@@ -359,9 +359,11 @@ function validateCpf (value: string) {
 | `validateOnUpdate` | `Boolean`  | false    |    Validates on input update.     |
 | `blockPaste` | `Boolean`  | false    |   Blocks paste events.      |
 | `blockCopy` | `Boolean`  | false    |    Blocks copy events.     |
+| `iconPosition` | `String`  | null    |    Set icon position.     |
 | `onChange`   | (value: string, event: any) => void |  | Callback function on input change.          |
 | `onBlur`   | (value: string, event: any) => void |  | Callback function triggered when the input loses focus.         |
 | `validateWhen`   | (value: string) => boolean |  | Function to determine when to validate.          |
 | `validate`   | (value: string) => boolean |  | Function to perform validation.          |
+| `validates`   | [{ validate: (value: string) => boolean; message: string; }] |  | Array of functions to perform validation.          |
 | `onValidate`   | (isError: boolean)=> void |  | Callback function after validation.          |
 
